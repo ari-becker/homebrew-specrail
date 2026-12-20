@@ -7,19 +7,19 @@ class Specrail < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/ari-becker/specrail/releases/download/v0.8.0/specrail-0.8.0-macos-arm64.tar.gz"
-      sha256 "2a9ebf201e73e93cb6ff7de219bc654402ccd909272f8de50aea0ed6d78ea1a6"
+      url "https://github.com/ari-becker/specrail/releases/download/v0.9.0/specrail-0.9.0-macos-arm64.tar.gz"
+      sha256 "d194ae11183ed746c9741a67c76b9e290f080bebb56e169dad0e429171bc1f3f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ari-becker/specrail/releases/download/v0.8.0/specrail-0.8.0-linux-amd64.tar.gz"
-      sha256 "7a9b1b01d138040855cc436c6efaef760a5850636e5305630e711b6c5b33da0e"
+      url "https://github.com/ari-becker/specrail/releases/download/v0.9.0/specrail-0.9.0-linux-amd64.tar.gz"
+      sha256 "daa9337f9341af460bddf599ae6441f09f49253043d75d2013e9061b53793862"
     end
     on_arm do
-      url "https://github.com/ari-becker/specrail/releases/download/v0.8.0/specrail-0.8.0-linux-arm64.tar.gz"
-      sha256 "e933eced35e4f55101005489e13237a5e5d13fc8d2d0471b44a0087b8f199c3e"
+      url "https://github.com/ari-becker/specrail/releases/download/v0.9.0/specrail-0.9.0-linux-arm64.tar.gz"
+      sha256 "3cbd84d9db6c7e1cb9c5cca8b7e3f5e0fb1bed6969c6157d72af3b175bc16e55"
     end
   end
 
